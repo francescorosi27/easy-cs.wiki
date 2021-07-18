@@ -1,0 +1,3 @@
+The thing is, this script was meant to be run on Replit, which has very poor security when it comes to hiding information, like the console, especially after the introduction of Spotlight pages. That is, unless you have a Hacker account, which costs money and therefore defeats the whole purpose of this script. However I do understand that not everyone is going to use this on a free IDE like Replit and that is why if you want the password to be outputted to the console, you just need specify the `--showpassword` argument. So to start Easy CS with that argument the command should be:  
+`./run.sh --showpassword`  
+Thanks for understanding.
