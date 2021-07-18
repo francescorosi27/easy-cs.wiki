@@ -1,1 +1,1 @@
-Welcome to the easy-cs wiki!
+GitHub won't let me delete this page, so hi there.
